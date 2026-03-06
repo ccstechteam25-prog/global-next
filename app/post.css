@@ -1,0 +1,208 @@
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --blockquote: #f3f4f6;
+  --code-bg: #0f172a;
+  --code-text: #e6eef8;
+}
+
+/* Dark mode */
+.dark {
+  --bg: #0b1220;
+  --text: #e6eef8;
+  --muted: #9ca3af;
+  --accent: #60a5fa;
+  --blockquote: #071025;
+  --code-bg: #071428;
+  --code-text: #dbeafe;
+}
+
+/* ==============================
+   ARTICLE CONTAINER (CRITICAL)
+================================ */
+.post-content {
+  background: var(--bg);
+  color: var(--text);
+
+  /* 🔥 FIX: prevent column collapse */
+  max-width: 100%;
+  margin: 0;
+
+  line-height: 1.72;
+  font-size: 16px;
+  text-align: justify;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* Clear floats from bad CMS HTML */
+.post-content::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ==============================
+   HEADINGS
+================================ */
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4 {
+  margin: 28px 0 12px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.post-content h1 { font-size: 2.2rem; }
+.post-content h2 { font-size: 1.6rem; }
+.post-content h3 { font-size: 1.25rem; }
+
+/* ==============================
+   PARAGRAPHS
+================================ */
+.post-content p {
+  margin: 0 0 18px;
+  font-size: 1.2rem;
+}
+
+/* ==============================
+   LINKS
+================================ */
+.post-content a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.post-content a:hover {
+  text-decoration: none;
+}
+
+/* ==============================
+   IMAGES & FIGURES (CRITICAL)
+================================ */
+.post-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5rem auto;
+  border-radius: 8px;
+
+  /* 🔥 kill layout-breaking floats */
+  float: none !important;
+}
+
+.post-content figure {
+  margin: 0;
+  text-align: center;
+}
+
+.post-content figcaption {
+  font-size: 18px !important;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 6px;
+  text-align: center;
+  line-height: 1.4;
+}
+/* ==============================
+   EMBEDS (YouTube, iframes)
+================================ */
+.post-content .embed-wrap {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin: 18px 0;
+}
+
+.post-content .embed-wrap iframe,
+.post-content .embed-wrap video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ==============================
+   BLOCKQUOTES
+================================ */
+.post-content blockquote {
+  margin: 20px 0;
+  padding: 16px 20px;
+  background: var(--blockquote);
+  border-left: 4px solid rgba(37, 99, 235, 0.2);
+  font-style: italic;
+  border-radius: 6px;
+}
+
+/* ==============================
+   LISTS
+================================ */
+.post-content ul,
+.post-content ol {
+  margin: 12px 0 18px 1.2rem;
+}
+
+/* ==============================
+   TABLES (SAFE)
+================================ */
+.post-content table {
+  width: 100%;
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 18px 0;
+}
+
+.post-content th,
+.post-content td {
+  padding: 10px 12px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+/* ==============================
+   CODE BLOCKS
+================================ */
+.post-content pre {
+  margin: 16px 0;
+  padding: 16px;
+  overflow: auto;
+  border-radius: 8px;
+  background: var(--code-bg);
+  color: var(--code-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco,
+    "Roboto Mono", "Courier New", monospace;
+  font-size: 0.95rem;
+}
+
+.post-content code {
+  background: rgba(27, 31, 35, 0.06);
+  padding: 0.15em 0.4em;
+  border-radius: 6px;
+}
+
+/* ==============================
+   MOBILE OPTIMIZATION
+================================ */
+@media (max-width: 640px) {
+  .post-content {
+    font-size: 16px;
+  }
+  .post-content h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ==============================
+   ACCESSIBILITY
+================================ */
+.post-content a:focus {
+  outline: 3px solid rgba(37, 99, 235, 0.25);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

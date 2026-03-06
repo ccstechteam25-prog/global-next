@@ -1,0 +1,144 @@
+/* ================================
+   CUSTOM PAGE CONTENT RESET
+   ================================ */
+.custom-page-content {
+  width: 100%;
+  display: block;
+}
+
+/* Prevent global center alignment */
+.custom-page-content table {
+  margin-top: 10px; 
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+}
+
+/* Main container width control */
+.custom-page-content table[width="100%"] {
+  max-width: 1100px;
+}
+
+/* ================================
+   TYPOGRAPHY
+   ================================ */
+.custom-page-content h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0b2d5c;
+  text-align: center;
+  margin: 20px 0 16px 0;
+}
+
+.custom-page-content h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0b2d5c;
+  margin: 24px 0 12px 0;
+  text-align: left;
+}
+
+.custom-page-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #111;
+  margin: 6px 0;
+  text-align: left;
+}
+
+/* Intro paragraph (centered only when directly under h1) */
+.custom-page-content h1 + p {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* ================================
+   SECTION CARDS (TABLES)
+   ================================ */
+.custom-page-content table td[align="left"] {
+  padding: 16px;
+  background: #f6f8fb;
+  border-radius: 6px;
+}
+
+/* Two-column tables spacing */
+.custom-page-content td[width="50%"] {
+  vertical-align: top;
+  padding: 8px;
+}
+
+/* ================================
+   BULLET STYLE (• ✔)
+   ================================ */
+.custom-page-content p::before {
+  display: inline-block;
+  width: auto;
+}
+
+.custom-page-content p {
+  padding-left: 2px;
+}
+
+/* ================================
+   CTA BUTTON
+   ================================ */
+.custom-page-content a {
+  display: inline-block;
+  margin: 16px 16px auto 0;
+  padding: 12px 26px;
+  background-color: #0b2d5c;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.custom-page-content a:hover {
+  background-color: #083060;
+}
+
+
+/* ================================
+   MOBILE FIX
+   ================================ */
+@media (max-width: 768px) {
+  .custom-page-content h1 {
+    font-size: 28px;
+  }
+
+  .custom-page-content h3 {
+    font-size: 20px;
+  }
+
+  .custom-page-content td[width="50%"] {
+    display: block;
+    width: 100%;
+  }
+}
+
+/* ================================
+   FOOTER COPYRIGHT
+   ================================ */
+
+.site-footer {
+  width: 100%;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;   /* stack lines */
+  align-items: center;      /* horizontal center */
+  justify-content: center;  /* vertical center */
+  gap: 6px;                 /* space between lines */
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.6;
+  color: #646566;
+}
